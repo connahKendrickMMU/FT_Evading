@@ -1,11 +1,11 @@
 # FT_Evading
 A small project where you evade being hit by various colliders, use the left shift key to perform a dash.
 ## Overview
-In this project you will look at using collision layers to allow the player to temporaly avoid attacks.
+In this project you will look at using collision layers to allow the player to temporarily avoid attacks.
 
 ## Where to find the relevant scripts
 
-Since we are using a varient project some of the script for the character are in the platformer folder, the scripts we create will still be in the public folder in the source directory. A video overview is [here.](https://mmutube.mmu.ac.uk/media/t/1_9sh03xf5)
+Since we are using a variant project some of the script for the character are in the platformer folder, the scripts we create will still be in the public folder in the source directory. A video overview is [here.](https://mmutube.mmu.ac.uk/media/t/1_9sh03xf5)
 
 ![Location of the scripts](Hints/Scripts.png)
 
@@ -17,16 +17,16 @@ The primary Actors are in **Content->Varient_Platforming->Blueprints**
 ![Location of blueprints](Hints/Blueprints.png)
 
 ## Task
-- Adjust the player and the projectiles collisions so if the player performs a dash they will pass throught the projectile, a guide can be found [here.](Solutions/FT_Evade%20Main%20Task.docx)
+- Adjust the player and the projectiles collisions so if the player performs a dash they will pass through the projectile, a guide can be found [here.](Solutions/FT_Evade%20Main%20Task.docx)
 ## Hints  
 
-To do this task you should use [collision layers](https://dev.epicgames.com/documentation/unreal-engine/collision-in-unreal-engine---overview). By putting colliders into layer we can decide when functionality should occur, e.g. a player can ignore a certian wall collider while enemies cannot. 
+To do this task you should use [collision layers](https://dev.epicgames.com/documentation/unreal-engine/collision-in-unreal-engine---overview). By putting colliders into layer we can decide when functionality should occur, e.g. a player can ignore a certain wall collider while enemies cannot. 
 
 ## Changes from base project
 
-The project has had some adjustments the two key are the creation of the **Auto Cannon** (Sources->Public) and the **FT_Evading Projectile** script. The cannon has a basic timer based upon the delta time that will fire a projectile every 10 seconds. The project is the same and the standardard 1st preson projectile, with some speed adjustments and disabling gravity. 
+The project has had some adjustments the two key are the creation of the **Auto Cannon** (Source->Public) and the **FT_Evading Projectile** script. The cannon has a basic timer based upon the delta time that will fire a projectile every 5 seconds. The project is the same as the standard first-person projectile, with some speed adjustments and disabling gravity. 
 
-In the **PlatformingCharacter** there is a new function to interupt the animation montage for the dash.
+In the **PlatformingCharacter** there is a new function to interrupt the animation montage for the dash.
 
 ## Challenges
 Test your might
@@ -40,7 +40,7 @@ AddActorLocalRotation(FRotator(0.f, 90.f, 0.f));
 ```
 
 ## Medium
-- I have done a simple timer, in reality you shout use the FTimer, see the an overview [here](https://tomlooman.com/unreal-engine-cpp-timers/) and try to replace the shoot with this technique, you can also see a partical solution in the [easy guideance task 1&2](Solutions/FT_Evade%20Easy%20Solution%20Expose%20Shooting%20Time.docx)
+- I have done a simple timer, in reality you should use the FTimer, see an overview [here](https://tomlooman.com/unreal-engine-cpp-timers/) and try to replace the shoot with this technique, you can also see a partial solution in the [easy guidance task 1&2](Solutions/FT_Evade%20Easy%20Solution%20Expose%20Shooting%20Time.docx)
 - If the player hits the projectile while not dashing, move the player back to the start position (**SetActorLocation** in **C++ Classes/Variant_Platforming/PlatformingCharacter.cpp**)
 - Redesign the map to expand on the use of the dash mechanic, see the [Cube Grid](https://dev.epicgames.com/documentation/unreal-engine/cubegrid-tool-in-unreal-engine?lang=en-US) Tool Guidance 
 
