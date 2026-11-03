@@ -1,7 +1,7 @@
 # FT_Evading
 A small project where you evade being hit by various colliders, use the left shift key to perform a dash.
 ## Overview
-In this project you will look at using collision layers to allow the player to temporarily avoid attacks.
+In this project you will look at using collision layers to allow the player to temporarily avoid attacks. The goal is to a create a Dash mechanic similar to Hollow knight with the [Shade Cloak](https://hollowknight.fandom.com/wiki/Shade_Cloak), which allows you to dash through enemies and damage, this is also similar to the roll [I-Frames in Darks Souls](https://www.reddit.com/r/DarkSouls2/comments/19479es/various_amounts_of_iframes_visualized/).
 
 ## Where to find the relevant scripts
 
