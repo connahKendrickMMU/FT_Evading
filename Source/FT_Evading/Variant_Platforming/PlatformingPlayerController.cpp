@@ -39,6 +39,10 @@ void APlatformingPlayerController::BeginPlay()
 
 void APlatformingPlayerController::SetupInputComponent()
 {
+	// let the base class create the controller's InputComponent; without it UE 5.8 crashes on Play
+	// when it sorts the input stack by priority and reads the null component
+	Super::SetupInputComponent();
+
 	// only add IMCs for local player controllers
 	if (IsLocalPlayerController())
 	{
